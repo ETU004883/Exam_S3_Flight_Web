@@ -13,44 +13,45 @@
 
 ## Identification du groupe
 
-| Champ | Valeur |
-|---|---|
-| Étudiant 1 : nom, prénom | |
-| Étudiant 1 : numéro étudiant | |
-| Étudiant 1 : user Git | |
-| Étudiant 2 : nom, prénom | |
-| Étudiant 2 : numéro étudiant | |
-| Étudiant 2 : user Git | |
-| SGBD choisi (MySQL ou PostgreSQL) | |
-| Lien du dépôt Git | |
-| Date de dernière mise à jour | |
+| Champ                             | Valeur                                              |
+| --------------------------------- | --------------------------------------------------- |
+| Étudiant 1 : nom, prénom          | HASINJAKA JEAN SAMUEL                               |
+| Étudiant 1 : numéro étudiant      | ETU004795                                           |
+| Étudiant 1 : user Git             | HasinjakajeanSamuel                                 |
+| Étudiant 2 : nom, prénom          | RAKOTONIERANA Irinah Erasmo                         |
+| Étudiant 2 : numéro étudiant      | ETU004883                                           |
+| Étudiant 2 : user Git             | ETU004883                                           |
+| SGBD choisi (MySQL ou PostgreSQL) | Mysql sqlite                                        |
+| Lien du dépôt Git                 | https://github.com/ETU004883/Exam_S3_Flight_Web.git |
+| Date de dernière mise à jour      | 14/12/2026                                          |
+|                                   |                                                     |
 
 ## Avancement global
 
-| Partie | Progression (cases cochées / total) |
-|---|---|
-| 0. Préparation | / 6 |
-| 1. Conception de la base | / 8 |
-| 2. Jeu de données de test | / 6 |
-| 3. Saisie des tournées | / 5 |
-| 4. Requêtes : bénéfices et rentabilité | / 6 |
-| 5. Pannes et disponibilité | / 5 |
-| 6. Salaire des livreurs | / 7 |
-| 7. Application web (Flight MVC) | / 7 |
-| 8. Finalisation | / 5 |
+| Partie                                 | Progression (cases cochées / total) |
+| -------------------------------------- | ----------------------------------- |
+| 0. Préparation                         | / 6                                 |
+| 1. Conception de la base               | / 8                                 |
+| 2. Jeu de données de test              | / 6                                 |
+| 3. Saisie des tournées                 | / 5                                 |
+| 4. Requêtes : bénéfices et rentabilité | / 6                                 |
+| 5. Pannes et disponibilité             | / 5                                 |
+| 6. Salaire des livreurs                | / 7                                 |
+| 7. Application web (Flight MVC)        | / 7                                 |
+| 8. Finalisation                        | / 5                                 |
 
 ---
 
 ## 0. Préparation
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
-| [ ] | Connexion à la base configurée et testée | | À faire | |
-| [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
-| [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
+| ✔   | Tâche                                                                      | Qui    | Statut  | Remarque |
+| --- | -------------------------------------------------------------------------- | ------ | ------- | -------- |
+| [ ] | Dépôt Git créé et partagé avec l'enseignant                                | Erasmo | Fait    |          |
+| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |        | À faire |          |
+| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        |        | À faire |          |
+| [ ] | Connexion à la base configurée et testée                                   |        | À faire |          |
+| [ ] | Répartition des tâches entre les deux membres du binôme                    |        | À faire |          |
+| [ ] | Lecture complète du sujet et liste des questions au besoin                 |        | À faire |          |
 
 ## 1. Conception de la base de données
 

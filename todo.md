@@ -43,40 +43,41 @@
 
 ## 0. Préparation
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
-| [ ] | Connexion à la base configurée et testée | | À faire | |
-| [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
-| [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
+| ✔    | Tâche                                                                      | Qui | Statut  | Remarque |
+| ---- | -------------------------------------------------------------------------- | --- | ------- | -------- |
+| [ ]  | Dépôt Git créé et partagé avec l'enseignant                                |     | À faire |          |
+| [ ]  | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |     | À faire |          |
+| [x ] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        |     | À faire |          |
+| [ ]  | Connexion à la base configurée et testée                                   |     | À faire |          |
+| [ ]  | Répartition des tâches entre les deux membres du binôme                    |     | À faire |          |
+| [ ]  | Lecture complète du sujet et liste des questions au besoin                 |     | À faire |          |
 
 ## 1. Conception de la base de données
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
+| ✔   | Tâche                                                                                              | Qui | Statut  | Remarque |
+| --- | -------------------------------------------------------------------------------------------------- | --- | ------- | -------- |
+| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |     | À faire |          |
+| [ ] | Modèle conceptuel de données (MCD) dessiné                                                         |     | À faire |          |
+| [ ] | Modèle logique de données (MLD) rédigé                                                             |     | À faire |          |
+| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  |     | À faire |          |
+| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             |     | À faire |          |
+| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    |     | À faire |          |
+| [ ] | Table des pannes de moto (date de début, date de fin)                                              |     | À faire |          |
+| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          |     | À faire |          |
+|     |                                                                                                    |     |         |          |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
 ## 2. Jeu de données de test
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | | À faire | |
-| [ ] | Au moins 4 motos et 4 livreurs | | À faire | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
+| ✔   | Tâche                                                                         | Qui | Statut  | Remarque |
+| --- | ----------------------------------------------------------------------------- | --- | ------- | -------- |
+| [ ] | Script `insert_data.sql` créé                                                 |     | À faire |          |
+| [ ] | Au moins 4 motos et 4 livreurs                                                |     | À faire |          |
+| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances         |     | À faire |          |
+| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour      |     | À faire |          |
+| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents |     | À faire |          |
+| [ ] | Pannes insérées, dont une qui chevauche deux mois                             |     | À faire |          |
 
 ## 3. Saisie des tournées
 

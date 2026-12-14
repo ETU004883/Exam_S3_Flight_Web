@@ -43,14 +43,14 @@
 
 ## 0. Préparation
 
-| ✔   | Tâche                                                                      | Qui | Statut  | Remarque |
-| --- | -------------------------------------------------------------------------- | --- | ------- | -------- |
-| [ ] | Dépôt Git créé et partagé avec l'enseignant                                |     | À faire |          |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |     | À faire |          |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        |     | À faire |          |
-| [ ] | Connexion à la base configurée et testée                                   |     | À faire |          |
-| [ ] | Répartition des tâches entre les deux membres du binôme                    |     | À faire |          |
-| [ ] | Lecture complète du sujet et liste des questions au besoin                 |     | À faire |          |
+| ✔ | Tâche | Qui | Statut | Remarque |
+|---|---|---|---|---|
+| [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
+| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
+| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
+| [ ] | Connexion à la base configurée et testée | | À faire | |
+| [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
+| [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
 
 ## 1. Conception de la base de données
 
